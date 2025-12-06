@@ -1,0 +1,20 @@
+{
+  "name": "@oussama_ilab/morocco-holidays",
+  "version": "0.0.2",
+  "description": "A simple Node.js module providing Moroccan public holidays, including fixed dates and Islamic holidays.",
+  "main": "index.js",
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "morocco",
+    "holidays"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "module"
+}
